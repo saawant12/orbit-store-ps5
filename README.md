@@ -1,7 +1,7 @@
 # Orbit Store (Beta)
 
 > ### 🌙 Orbit is winding down
-> This project is no longer actively maintained — the latest release is the final one.
+> This project is no longer actively maintained. [The latest release](https://github.com/saawant12/orbit-store-ps5/releases/tag/v1.9.7) is the final one.
 > **Everything keeps working:** the app, the catalogue, downloads and update checks all stay online. This repository is now read-only (archived), so there won't be new releases, issues or pull requests. Download links will age over time, and newer console firmwares may not be supported. Thank you to everyone who used, tested and supported Orbit. ❤️
 
 ### A modern, no-BS download manager for PS5.
