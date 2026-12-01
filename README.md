@@ -1,5 +1,9 @@
 # Orbit Store (Beta)
 
+> ### 🌙 Orbit is winding down
+> This project is no longer actively maintained — the latest release is the final one.
+> **Everything keeps working:** the app, the catalogue, downloads and update checks all stay online. This repository is now read-only (archived), so there won't be new releases, issues or pull requests. Download links will age over time, and newer console firmwares may not be supported. Thank you to everyone who used, tested and supported Orbit. ❤️
+
 ### A modern, no-BS download manager for PS5.
 
 Orbit runs on your PS5. Pick a game, choose its source and format, and Orbit downloads it straight to the console or a drive plugged into it. Use it on your TV with a controller from the Games row, or pair a phone or computer to manage the same downloads over your home network.

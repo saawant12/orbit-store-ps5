@@ -1,6 +1,11 @@
 {
   "announcements": [
     {
+      "id": "orbit-sunset-2026-12-01",
+      "title": "Orbit is winding down — but it keeps working",
+      "message": "After a long run, Orbit is stepping back: this is the last update. Everything you have installed keeps working, and the catalogue, downloads and support pages stay online. There just won't be new games, features or fixes from here on. Thank you for being part of it. ❤️"
+    },
+    {
       "id": "orbitnet-coming-soon-2026-11-16",
       "title": "OrbitNet is coming soon: online multiplayer for jailbroken PS5s",
       "message": "From the developer of Orbit. getorbitnet.com",
